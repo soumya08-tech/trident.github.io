@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Armed Forces</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f8ff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Header / Navigation */
+        header {
+            background-color: #1e293b;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        /* Main Container for Three Vertical Sections */
+        .vertical-container {
+            display: flex;
+            flex: 1;
+            width: 100%;
+        }
+
+        /* Shared Column Styling */
+        .vertical-section {
+            flex: 1;
+            padding: 45px 30px 60px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            text-align: center;
+            transition: transform 0.2s ease;
+        }
+
+        /* Balanced Flag/Emblem Image Styling */
+        .section-img {
+            width: 240px;
+            height: 180px;
+            object-fit: contain; /* Keeps the full image visible without cropping */
+            border-radius: 6px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        /* White card background for Section 2's crest so it frames neatly against sky blue */
+        .section-2 .section-img {
+            background-color: #ffffff;
+            padding: 8px;
+        }
+
+        .vertical-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+        }
+
+        .vertical-section p {
+            max-width: 320px;
+            line-height: 1.6;
+            margin-bottom: 22px;
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        /* Section 1: Olive Green (Indian Army) */
+        .section-1 {
+            background-color: #4b5320;
+            color: #fffabd;
+        }
+
+        .section-1 h2 {
+            color: #fffabd;
+        }
+
+        .section-1 .btn {
+            background-color: #fffabd;
+            color: #4b5320;
+        }
+
+        .section-1 .btn:hover {
+            background-color: #f5ee9e;
+        }
+
+        /* Section 2: Sky Blue (Indian Air Force) */
+        .section-2 {
+            background-color: #87ceeb;
+            color: #0c4a6e;
+        }
+
+        .section-2 h2 {
+            color: #0369a1;
+        }
+
+        .section-2 .btn {
+            background-color: #0369a1;
+            color: #ffffff;
+        }
+
+        .section-2 .btn:hover {
+            background-color: #075985;
+        }
+
+        /* Section 3: Navy Blue (Indian Navy) */
+        .section-3 {
+            background-color: #000080;
+            color: #ffffff;
+        }
+
+        .section-3 h2 {
+            color: #f3f4f6;
+        }
+
+        .section-3 .btn {
+            background-color: #ffffff;
+            color: #000080;
+        }
+
+        .section-3 .btn:hover {
+            background-color: #e5e7eb;
+        }
+
+        /* Shared Button Styling */
+        .btn {
+            padding: 10px 22px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1e293b;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9rem;
+            color: #e2e8f0;
+        }
+
+        /* Responsive: Stacks columns on smaller/mobile screens */
+        @media (max-width: 768px) {
+            .vertical-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">MySite</div>
+    </header>
+
+    <!-- Three Vertical Sections -->
+    <main class="vertical-container">
+        
+        <!-- Vertical Section 1: Olive Green -->
+        <section id="sec1" class="vertical-section section-1">
+            
+            <h2>INDIAN ARMY</h2>
+            <img src="Indian_Army.jpg" alt="Indian Army Flag" class="section-img">
+                        <p>"सेवा परमो धर्मः"</p>
+
+            <a href="#sec2" class="btn">Learn More</a>
+        </section>
+
+        <!-- Vertical Section 2: Sky Blue -->
+        <section id="sec2" class="vertical-section section-2">
+            <!-- Make sure your uploaded Air Force image is named airforce-flag.png -->
+            <h2>INDIAN AIR FORCE</h2>
+                       <img src="Indian_Air_Force.jpg" alt="Indian Air Force Crest" class="section-img">
+                         <p>"नभः स्पृशं दीप्तम्"</p>
+
+            <a href="#sec3" class="btn">Learn More</a>
+        </section>
+
+        <!-- Vertical Section 3: Navy Blue -->
+        <section id="sec3" class="vertical-section section-3">
+            <h2>INDIAN NAVY</h2>
+                        <img src="indian_navy.jpg" alt="Indian Navy Ensign" class="section-img">
+                        <p>"शं नो वरुणः"</p>
+
+            <a href="#sec1" class="btn">Learn More</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 MySite. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
